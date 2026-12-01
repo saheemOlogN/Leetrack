@@ -10,7 +10,7 @@ ll countUgly(int n,ll a,ll b,ll c){
     count -=n/ac;
     count +=n/abc;
 
-    return count;
+   return count;
 }
 
     int nthUglyNumber(int n, int a, int b, int c) {
