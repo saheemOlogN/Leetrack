@@ -556,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/saheemOlogN/Leetrack/tree/master/0079-word-search) |
 | [0386-lexicographical-numbers](https://github.com/saheemOlogN/Leetrack/tree/master/0386-lexicographical-numbers) |
+| [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/saheemOlogN/Leetrack/tree/master/1254-number-of-closed-islands) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saheemOlogN/Leetrack/tree/master/2097-valid-arrangement-of-pairs) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [1096-brace-expansion-ii](https://github.com/saheemOlogN/Leetrack/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/saheemOlogN/Leetrack/tree/master/1254-number-of-closed-islands) |
@@ -574,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saheemOlogN/Leetrack/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/saheemOlogN/Leetrack/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/saheemOlogN/Leetrack/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -738,6 +741,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/saheemOlogN/Leetrack/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/saheemOlogN/Leetrack/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
