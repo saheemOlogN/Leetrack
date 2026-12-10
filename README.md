@@ -555,6 +555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/saheemOlogN/Leetrack/tree/master/0079-word-search) |
+| [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
 | [0386-lexicographical-numbers](https://github.com/saheemOlogN/Leetrack/tree/master/0386-lexicographical-numbers) |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
@@ -566,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [1096-brace-expansion-ii](https://github.com/saheemOlogN/Leetrack/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
@@ -576,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saheemOlogN/Leetrack/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/saheemOlogN/Leetrack/tree/master/3310-remove-methods-from-project) |
@@ -814,4 +817,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/saheemOlogN/Leetrack/tree/master/2097-valid-arrangement-of-pairs) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
