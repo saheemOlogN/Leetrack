@@ -566,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0210-course-schedule-ii) |
 | [0386-lexicographical-numbers](https://github.com/saheemOlogN/Leetrack/tree/master/0386-lexicographical-numbers) |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/saheemOlogN/Leetrack/tree/master/1254-number-of-closed-islands) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saheemOlogN/Leetrack/tree/master/2097-valid-arrangement-of-pairs) |
@@ -578,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
 | [1096-brace-expansion-ii](https://github.com/saheemOlogN/Leetrack/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/saheemOlogN/Leetrack/tree/master/1254-number-of-closed-islands) |
@@ -590,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saheemOlogN/Leetrack/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/saheemOlogN/Leetrack/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/saheemOlogN/Leetrack/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -755,6 +758,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/saheemOlogN/Leetrack/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/saheemOlogN/Leetrack/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/saheemOlogN/Leetrack/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/saheemOlogN/Leetrack/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -836,4 +840,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/saheemOlogN/Leetrack/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
