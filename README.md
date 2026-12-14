@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/saheemOlogN/Leetrack/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/saheemOlogN/Leetrack/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/saheemOlogN/Leetrack/tree/master/0491-non-decreasing-subsequences) |
+| [0518-coin-change-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/saheemOlogN/Leetrack/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/saheemOlogN/Leetrack/tree/master/0560-subarray-sum-equals-k) |
 | [0739-daily-temperatures](https://github.com/saheemOlogN/Leetrack/tree/master/0739-daily-temperatures) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/saheemOlogN/Leetrack/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/saheemOlogN/Leetrack/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/saheemOlogN/Leetrack/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0518-coin-change-ii) |
 | [0678-valid-parenthesis-string](https://github.com/saheemOlogN/Leetrack/tree/master/0678-valid-parenthesis-string) |
 | [0838-push-dominoes](https://github.com/saheemOlogN/Leetrack/tree/master/0838-push-dominoes) |
 | [0940-distinct-subsequences-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0940-distinct-subsequences-ii) |
@@ -848,4 +850,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/saheemOlogN/Leetrack/tree/master/0785-is-graph-bipartite) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/saheemOlogN/Leetrack/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
