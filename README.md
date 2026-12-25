@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/saheemOlogN/Leetrack/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/saheemOlogN/Leetrack/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/saheemOlogN/Leetrack/tree/master/0051-n-queens) |
+| [0056-merge-intervals](https://github.com/saheemOlogN/Leetrack/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/saheemOlogN/Leetrack/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/saheemOlogN/Leetrack/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/saheemOlogN/Leetrack/tree/master/0079-word-search) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/saheemOlogN/Leetrack/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/saheemOlogN/Leetrack/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/saheemOlogN/Leetrack/tree/master/0215-kth-largest-element-in-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/saheemOlogN/Leetrack/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0912-sort-an-array](https://github.com/saheemOlogN/Leetrack/tree/master/0912-sort-an-array) |
@@ -893,4 +895,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/saheemOlogN/Leetrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/saheemOlogN/Leetrack/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
